@@ -16,6 +16,9 @@ The notebook `tiredness_analysis.ipynb`:
 
 Figures are saved in `figures/`, the correlation table in `results/`, and the report is in `report/report.pdf`.
 
+## How to run
+Open `tiredness_analysis.ipynb` in Google Colab or Jupyter, upload the Excel file, and run all cells.
+
 ## Main results
 - Sleeping less and more screen time were related to more tiredness, but only weakly.
 - Studying more was related to *less* tiredness, partly because on party days I barely studied but was tired.
