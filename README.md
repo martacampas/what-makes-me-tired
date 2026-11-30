@@ -13,6 +13,8 @@ The notebook `tiredness_analysis.ipynb`:
 2. Shows how my tiredness changed over time.
 3. Calculates the correlation between each habit and my tiredness to check the hypotheses.
 4. Compares party and sick days with normal days.
+5. Repeats the correlations without party and sick days.
+6. Calculates the average sleep of the last three nights.
 
 Figures are saved in `figures/`, the correlation table in `results/`, and the report is in `report/report.pdf`.
 
@@ -24,3 +26,4 @@ Open `tiredness_analysis.ipynb` in Google Colab or Jupyter, upload the Excel fil
 - Studying more was related to *less* tiredness, partly because on party days I barely studied but was tired.
 - Gym time had no relationship with tiredness.
 - Party and sick days had a bigger effect than my daily habits.
+- Without party and sick days, sleep was much more related to tiredness, especially the average sleep of the last three nights.
