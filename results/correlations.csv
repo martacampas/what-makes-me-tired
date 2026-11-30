@@ -1,0 +1,5 @@
+habit,correlation,correlation_normal_days
+sleep_hours,-0.25,-0.5
+study_hours,-0.34,-0.25
+screen_time_hours,0.25,0.23
+gym_duration_min,-0.03,0.13
