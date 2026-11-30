@@ -1,4 +1,4 @@
-# What Makes Me Tired
+# What Makes Me Tired?
 
 Pet project for the Massive Data Mining course (UPF). For 49 days (October 5 – November 22, 2026) I recorded my daily habits and rated how tired I felt from 1 (not tired) to 5 (very tired).
 
